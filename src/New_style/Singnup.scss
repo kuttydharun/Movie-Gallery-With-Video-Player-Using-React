@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.container {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+    url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+form {
+  width: 420px;
+  padding: 45px 40px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  animation: zoomIn 0.7s ease;
+}
+
+
+form h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  letter-spacing: 3px;
+  font-weight: 700;
+
+  background-image: linear-gradient(45deg, #ffdd00, #ff4d00);
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.85);
+  transition: 0.3s;
+}
+
+form input:focus {
+  box-shadow: 0 0 0 3px rgba(255, 221, 0, 0.4);
+}
+
+
+form button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ffdd00, #ff4d00);
+  transition: 0.35s;
+}
+
+
+form button a {
+  text-decoration: none;
+  color:black;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 45px rgba(255, 77, 0, 0.6);
+}
+
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+@media (max-width: 500px) {
+  form {
+    width: 90%;
+    padding: 35px 25px;
+  }
+}

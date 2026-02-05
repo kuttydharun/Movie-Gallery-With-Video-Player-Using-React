@@ -1,0 +1,116 @@
+
+.sdiv {
+  padding: 30px;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  min-height: 100vh;
+  color: #fff;
+}
+
+
+.sh1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 25px;
+  color: #ff3d00;
+  letter-spacing: 2px;
+}
+
+
+.search-box {
+  display: block;
+  margin: 0 auto 30px auto;
+  width: 60%;
+  padding: 12px 18px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #2a2a2a;
+  color: #fff;
+
+  &::placeholder {
+    color: #aaa;
+  }
+}
+
+
+.moviecard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
+
+
+.movie-item {
+  background: #1e1e1e;
+  border-radius: 15px;
+  padding: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(255, 61, 0, 0.5);
+  }
+}
+
+
+.homeimg {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.movie-title {
+  margin-top: 12px;
+  font-size: 18px;
+  text-align: center;
+  color: #ffccbc;
+}
+
+
+.like-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+
+  button {
+    background: #ff3d00;
+    border: none;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s ease, transform 0.2s ease;
+
+    &:hover {
+      background: #e53900;
+      transform: scale(1.05);
+    }
+  }
+
+  span {
+    font-size: 14px;
+    color: #ffcdd2;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .search-box {
+    width: 90%;
+  }
+
+  .sh1 {
+    font-size: 32px;
+  }
+
+  .homeimg {
+    height: 240px;
+  }
+}

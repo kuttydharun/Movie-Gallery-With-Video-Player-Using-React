@@ -1,0 +1,300 @@
+{
+  "items":[
+    {
+    "id":"1",
+    "movie":"kumki2",
+    "derector":"Prabu soloman",
+    "hero":"mathi",
+    "imgUrl":"./C:/Users/LENOVO/OneDrive/Desktop/react/movieapp/src/Image/Kumki2.png",
+    "videoUrl":"./C:/Users/LENOVO/OneDrive/Desktop/react/movieapp/public/Videos/Kumki2.mp4"
+    },
+    {
+    "id":"2",
+    "movie":"dawood",
+    "derector":"Prashanth Raman ",
+    "hero":"linga deenadayalan",
+    "heroine":"deleepan",
+    "imgUrl":"./src/Image/Dawood.png",
+    "videoUrl":"./C:public/Videos/Dawood.mp4"
+    },
+{
+    "id":"3",
+    "movie":"kutram thavir",
+    "derector":"Prashanth Raman ",
+    "hero":"linga deenadayalan",
+    "heroine":"deleepan",
+    "imgUrl":"./src/Image/kutram thavir.jpeg",
+    "videoUrl":"./public/Videos/Kutram thavir.mp4"
+},
+{
+   "id":"4",
+    "movie":"Madras mafia companey",
+    "derector":"Prashanth Raman ",
+    "hero":"Anandaraj",
+    "heroine":"Samyutha Shanmughanathan",
+    "imgUrl":"./src/Image/madras mafia companey.png",
+    "videoUrl":"./public/Videos/Madras mafia companey.mp4"
+},
+{
+  "id":"5",
+    "movie":"Vattakara",
+    "derector":"Prashanth Raman ",
+    "hero":"Anandaraj",
+    "heroine":"Samyutha Shanmughanathan",
+    "imgUrl":"./src/Image/Vattakara.png",
+    "videoUrl":"./public/Videos/Vattakara.mp4"
+},
+{
+  "id":"6",
+    "movie":"Idlykadai",
+    "derector":"Dhanush ",
+    "hero":"Dhanush",
+    "heroine":"Nithya menan",
+    "imgUrl":"./src/Image/Idlykadai.png",
+    "videoUrl":"./public/Videos/Idlykadai.mp4"
+},
+{
+  "id":"7",
+    "movie":"Bison Kalamaadan",
+    "derector":"Mari selvaraj ",
+    "hero":"Dhuru vikram",
+    "heroine":"anupama parameshewaran",
+    "imgUrl":"./src/Image/Bison.png",
+    "videoUrl":"./public/Videos/Bison.mp4"
+},
+{
+   "id":"8 ",
+    "movie":"Maman",
+    "derector":"Prasath pandiyaraj ",
+    "hero":"Soori",
+    "heroine":"Aishwarya lekshmi",
+    "imgUrl":"./src/Image/manan.png",
+    "videoUrl":"./public/Videos/Maman.mp4"
+},
+{
+   "id":"9 ",
+    "movie":"Jai beem",
+    "derector":"T.J.Gnanavel ",
+    "hero":"Surya",
+    "heroine":"Rajishs vijayan",
+    "imgUrl":"./src/Image/Jaibeem.png",
+    "videoUrl":"./public/Videos/Jai beem.mp4"
+},
+{
+   "id":"10",
+    "movie":"Retro",
+    "derector":"Karthik Subraj",
+    "hero":"Surya",
+    "heroine":"Pooja hedge",
+    "imgUrl":"./src/Image/Retro.png",
+    "videoUrl":"./public/Videos/Retro.mp4"
+},
+{
+   "id":"11",
+    "movie":"Dude",
+    "derector":"Keerthiswaren",
+    "hero":"Pradeep rangaraj",
+    "heroine":"Mamitha baiju",
+    "imgUrl":"./src/Image/Dute.png",
+    "videoUrl":"./public/Videos/Dute.mp4"
+},
+{
+  
+   "id":"12",
+    "movie":"Amaran",
+    "derector":"Rajkumar periasamy",
+    "hero":"Sivakarthikeyan",
+    "heroine":"Saipallavi",
+    "imgUrl":"./src/Image/Amaran.png",
+    "videoUrl":"public/Videos/Amaran.mp4"
+},
+{
+   "id":"13",
+    "movie":"96",
+    "derector":"Peram kumar",
+    "hero":"Vijay sethupathy",
+    "heroine":"Thirsha Kirshnan",
+    "imgUrl":"./src/Image/96.png",
+    "videoUrl":"public/Videos/96.mp4"
+},
+{
+   "id":"14",
+    "movie":"Jayam",
+    "derector":"Teja",
+    "hero":"Jayam ravi",
+    "heroine":"Satha",
+    "imgUrl":"./src/Image/Jayam.png",
+    "videoUrl":"public/Videos/Jayam.mp4"
+},
+{
+   "id":"15",
+    "movie":"Jeo",
+    "derector":"Hariharan ram",
+    "hero":"Reo raj",
+    "heroine":"Malaviga manoj",
+    "imgUrl":"./src/Image/Joe.png",
+    "videoUrl":"public/Videos/jeo.mp4"
+},
+{
+  "id":"16",
+    "movie":" Chillunu oru kathal",
+    "derector":"Kirshna",
+    "hero":"Surya",
+    "heroine":"jyothika,Bhoomika",
+    "imgUrl":"./src/Image/Chillunu oru kathal.png",
+    "videoUrl":"./public/Videos/Chillunu oru kathal.mp4"
+},
+{
+  "id":"17",
+    "movie":"IPL",
+    "derector":"Karunakaran",
+    "hero":"TTF Vasan",
+    "heroine":"Abirami",
+    "imgUrl":"public/Image/IPL.jpg  ",
+    "videoUrl":"public/Videos/IPL.mp4"
+},
+{
+  "id":"18",
+    "movie":"Cooli",
+    "derector":"Logash Kanagaraj",
+    "hero":"Ranji",
+    "imgUrl":"public/Image/Coolie.png",
+    "videoUrl":"public/Videos/Coolie.mp4"
+},
+{
+  "id":"19",
+    "movie":"Tharunam",
+    "derector":"Karunakaran",
+    "hero":"Kirshen Das",
+    "heroine":"Smruthi Venkat",
+    "imgUrl":"public/Image/Tharunam.png",
+    "videoUrl":"public/Videos/Tharunam.mp4"
+},
+{
+    "id":"20",
+    "movie":"kudumbasthan",
+    "derector":"Rajeshwar Kalisamy ",
+    "hero":"K.Manikandan",
+    "heroine":"Saanve Megghana as Vennila Nila",
+    "imgUrl":"public/Image/Kudumbasthan.png",
+    "videoUrl":"public/Videos/Kudumbasthan.mp4"
+},
+{
+    "id":"21",
+    "movie":"Ghilli",
+    "derector":"Dharani",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Thirsha Kirshnan",
+    "imgUrl":"public/Image/Gilli.png",
+    "videoUrl":"public/Videos/Ghilli.mp4"
+},
+{
+    "id":"22",
+    "movie":"Sarkar",
+    "derector":"Ram Gopal Varma",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Keerthisuresh",
+    "imgUrl":"public/Image/Sarkar.png",
+    "videoUrl":"public/Videos/Sarkar.mp4"
+},
+{
+    "id":"23",
+    "movie":"Bigil",
+    "derector":"Atliee kumar",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Nayanthara",
+    "imgUrl":"public/Image/Bigil.png",
+    "videoUrl":"public/Videos/Bigil.mp4"
+},
+{
+    "id":"24",
+    "movie":"G.O.A.T",
+    "derector":"Venkat prabu",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Sneha Anuratha",
+    "imgUrl":"public/Image/GOAT.png",
+    "videoUrl":"public/Videos/GOAT.mp4"
+},
+{
+    "id":"25",
+    "movie":"Master",
+    "derector":"Logash Kanagaraj",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Thirsha Kirshnan",
+    "imgUrl":"public/Image/Master.png",
+    "videoUrl":"public/Videos/Master.mp4"
+},
+{
+    "id":"26",
+    "movie":"LEO",
+    "derector":"Logash Kanagaraj",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Thirsha Kirshnan",
+    "imgUrl":"public/Image/LEO.png",
+    "videoUrl":"public/Videos/LEO.mp4"
+},
+{
+    "id":"27",
+    "movie":"Bhairava",
+    "derector":"Barathan",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Keerthisuresh",
+    "imgUrl":"public/Image/Bhairava.png",
+    "videoUrl":"public/Videos/Bhairava.mp4"
+},
+{
+    "id":"28",
+    "movie":"Thullatha manamum Thullnum",
+    "derector":"S.Ezhil",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Simran",
+    "imgUrl":"public/Image/Thullatha manamum Thullum.png",
+    "videoUrl":"public/Videos/Tullatha Manamum Thullum.mp4"
+},
+{
+  "id":"29",
+    "movie":"Nalaya Thirppu",
+    "derector":"S.G.Chandrasekhar",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Keerthana",
+    "imgUrl":"public/Image/Nallaya Thirppu.png",
+    "videoUrl":"public/Videos/Nallaya thirppu.mp4"
+},
+{
+   "id":"30",
+    "movie":"Jana Nayagan",
+    "derector":"H.Vinoth",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Pooja Hegde",
+    "imgUrl":"public/Image/Jana nayagan.png",
+    "videoUrl":"public/Videos/Jana Nayagan.mp4"
+},
+{
+    "id":"31",
+    "movie":"Mersal",
+    "derector":"Atlee Kumar",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Nithya Menen",
+    "imgUrl":"public/Image/Master.png",
+    "videoUrl":"public/Videos/Mersal.mp4"
+},
+{
+    "id":"32",
+    "movie":"Beast",
+    "derector":"Nelson Dhilipkumar",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Pooja Hegde",
+    "imgUrl":"public/Image/Beast.png",
+    "videoUrl":"public/Videos/Beast.mp4"
+},
+{
+  "id":"33",
+    "movie":"Theri",
+    "derector":"Atlee Kumar",
+    "hero":"Thalpathy Vijay",
+    "heroine":"Samyutha Shanmughanathan",
+    "imgUrl":"public/Image/Theri.png",
+    "videoUrl":"public/Videos/Theri.mp4"
+}
+]
+}
